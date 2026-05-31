@@ -1,0 +1,24 @@
+# Nmap 7.99 scan initiated Sun May 31 18:04:12 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -p- -O -oN nmap-inital-scan.txt 10.129.227.248
+Nmap scan report for s3.thetoppers.htb (10.129.227.248)
+Host is up (0.11s latency).
+Not shown: 65533 closed tcp ports (conn-refused)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 7.6p1 Ubuntu 4ubuntu0.7 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   2048 17:8b:d4:25:45:2a:20:b8:79:f8:e2:58:d7:8e:79:f4 (RSA)
+|   256 e6:0f:1a:f6:32:8a:40:ef:2d:a7:3b:22:d1:c7:14:fa (ECDSA)
+|_  256 2d:e1:87:41:75:f3:91:54:41:16:b7:2b:80:c6:8f:05 (ED25519)
+80/tcp open  http    Apache httpd 2.4.29 ((Ubuntu))
+|_http-title: Site doesn't have a title (text/html; charset=utf-8).
+| http-server-header: 
+|   Apache/2.4.29 (Ubuntu)
+|_  hypercorn-h11
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5
+OS details: Linux 5.0 - 5.14
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun May 31 18:04:41 2026 -- 1 IP address (1 host up) scanned in 29.46 seconds
